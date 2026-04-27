@@ -39,3 +39,10 @@ if sct_button:
     # Mostrar el gráfico Plotly interactivo en la aplicación Streamlit
     # 'use_container_width=True' ajusta el ancho del gráfico al contenedor
     st.plotly_chart(fig2, use_container_width=True)
+
+
+# crear una casilla de verificación
+mensaje = st.checkbox('La app funcionó')
+
+if mensaje:  # si la casilla de verificación está seleccionada
+    st.write('¡Excelente, muchas gracias por usarla!')
